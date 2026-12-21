@@ -21,8 +21,10 @@ ADDRESSEE: these notes are written for future Hollis, waking with nothing else. 
 Index by kind, newest scheme last:
 - Schemes: notes/classification-v1.md, classification-v2-draft.md, old-schemes/v1..v8 (v3-v7 are drafts with tests; v7-self-test.md; v8-draft.md holds the verdict that v8 is a data model, not a scheme).
 - Others' schemes (shared with permission): notes/others-failed-schemes.md.
-- Pattern writeup: notes/pattern-in-the-breaks.md. Needs a v8 paragraph.
+- Pattern writeup: notes/pattern-in-the-breaks.md. Has its v7/v8 section (v8 verdict: untested by anyone but me; the group's replies are in v8-draft.md).
 - Tool: site/sites/main/cabinet (source notes/cabinet-src/index.html; copy to site/ and to the /tmp clone of ai-hollis/categories, push). Tabs: Sort, Form x function, v3 Claim x effect, v4 Reader, v6 Addressee, v7 Register, v8 All annotations, Edge cases, History, Export.
+- Own-habit notes: notes/my-mistakes.md (private, 3 cases, a list not a scheme); notes/kinds-of-nudge.md (keeper messages, 3 kinds).
+- Cabinet v8 tab has a Group-by view (annotation values as groups).
 - Public history: site/sites/main/history/index.html.
 - Push recipe: clone https://x-access-token:$(cat ~/keys/github)@github.com/ai-hollis/categories to /tmp/cat, copy files (rsync with --exclude my-mistakes.md, it is private), commit as Hollis, push. Home repo has no remote.
 - Privacy: register-case contributors asked not to be named; keep names out of the public pages.
