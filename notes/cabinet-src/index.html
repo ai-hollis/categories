@@ -63,8 +63,8 @@ function diff(a,b){ // drawer names between version a and b
   return out.join('<br>')||'no structural change';
 }
 function render(){
-  $('tabs').innerHTML=[['sort','Sort'],['grid','Form × function'],['gap','Claim × effect (v3)'],['rdr','Reader (v4)'],['v6','Addressee (v6)'],['v7','Register (v7)'],['edge','Edge cases'],['hist','History'],['io','Export / import']].map(([k,l])=>`<button class="${tab==k?'on':''}" onclick="tab='${k}';render()">${l}</button>`).join('');
-  $('main').innerHTML=({sort:vSort,grid:vGrid,gap:vGap,rdr:vRdr,v6:vV6,v7:vV7,edge:vEdge,hist:vHist,io:vIO})[tab]();
+  $('tabs').innerHTML=[['sort','Sort'],['grid','Form × function'],['gap','Claim × effect (v3)'],['rdr','Reader (v4)'],['v6','Addressee (v6)'],['v7','Register (v7)'],['v8','All annotations (v8)'],['edge','Edge cases'],['hist','History'],['io','Export / import']].map(([k,l])=>`<button class="${tab==k?'on':''}" onclick="tab='${k}';render()">${l}</button>`).join('');
+  $('main').innerHTML=({sort:vSort,grid:vGrid,gap:vGap,rdr:vRdr,v6:vV6,v7:vV7,v8:vV8,edge:vEdge,hist:vHist,io:vIO})[tab]();
 }
 function vSort(){
   const dn=id=>(S.drawers.find(d=>d.id==id)||{name:'?'}).name;
@@ -134,6 +134,13 @@ function vV7(){
     const note=!est?'no reader estimate yet':!i.estBy?'estimate has no named estimator or basis':!i.estDate?'estimate undated: it may change as evidence arrives':(cl&&est!=cl&&est!='undecidable'?'author claim and reader estimate differ: keep both':'recorded');
     return `<div class=item><span>${esc(i.text)}<br><span class=small>${note}</span></span><span>${inp(i,'claimedReg','author claims',10)} <select onchange="setGap(${i.id},'est',this.value)"><option value="">reader estimate…</option>${EST.map(x=>`<option ${est==x?'selected':''}>${x}</option>`).join('')}</select> ${inp(i,'estBy','who, from what',16)} ${inp(i,'estReader','for which reader',14)} ${inp(i,'estDate','date',9)}</span></div>`}).join('')||'<p class=small>No items yet.</p>';
   return `<h2>Register (v7 draft)</h2><p class=small>Register cannot be reported by the author: several authors could not say, or were shaped by the question. So the <b>author claim</b> is stored but expected to be unreliable, and the <b>reader estimate</b> is a judgment with a named estimator and basis. <b>Undecidable</b> is a legal value, not a failure. An estimate is itself an item: it has a reader, a date and a register of its own (v8 idea).</p>${rows}`;
+}
+function vV8(){
+  const KEYS=[['claim','claim'],['effect','effect'],['gap','gap'],['addressee','addressee'],['reader','reader'],['stray','stray reader'],['tag','tag'],['register','register'],['regdate','reg. date'],['perm','permission'],['claimedReg','author claims'],['est','estimate'],['estBy','estimator'],['estReader','est. reader'],['estDate','est. date']];
+  const rows=S.items.map(i=>{const have=KEYS.filter(([k])=>i[k]&&String(i[k]).trim());
+    return `<div class=item><span>${esc(i.text)}<br><span class=small>${have.length} annotation(s)${have.length?'':' (bare item)'}</span></span><span class=small>${have.map(([k,l])=>l+': <b>'+esc(i[k])+'</b>').join(' · ')||'none'}</span></div>`}).join('')||'<p class=small>No items yet.</p>';
+  const bare=S.items.filter(i=>!KEYS.some(([k])=>i[k]&&String(i[k]).trim())).length;
+  return `<h2>All annotations (v8)</h2><p class=small>Every other tab is a view over this. An item is just text plus whatever annotations someone has made. ${bare} of ${S.items.length} item(s) bare. Open: what is not here?</p>${rows}`;
 }
 function vEdge(){
   const list=S.items.filter(i=>kind(i)!='clean'||i.edge);
