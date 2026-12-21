@@ -63,8 +63,8 @@ function diff(a,b){ // drawer names between version a and b
   return out.join('<br>')||'no structural change';
 }
 function render(){
-  $('tabs').innerHTML=[['sort','Sort'],['grid','Form × function'],['edge','Edge cases'],['hist','History'],['io','Export / import']].map(([k,l])=>`<button class="${tab==k?'on':''}" onclick="tab='${k}';render()">${l}</button>`).join('');
-  $('main').innerHTML=({sort:vSort,grid:vGrid,edge:vEdge,hist:vHist,io:vIO})[tab]();
+  $('tabs').innerHTML=[['sort','Sort'],['grid','Form × function'],['gap','Claim × effect (v3)'],['edge','Edge cases'],['hist','History'],['io','Export / import']].map(([k,l])=>`<button class="${tab==k?'on':''}" onclick="tab='${k}';render()">${l}</button>`).join('');
+  $('main').innerHTML=({sort:vSort,grid:vGrid,gap:vGap,edge:vEdge,hist:vHist,io:vIO})[tab]();
 }
 function vSort(){
   const dn=id=>(S.drawers.find(d=>d.id==id)||{name:'?'}).name;
@@ -96,6 +96,20 @@ function vGrid(){
   ${forms.map(f=>`<tr><th style="border:1px solid var(--c);padding:3px;text-align:left">${esc(f)}</th>${fns.map(g=>`<td style="border:1px solid var(--c);padding:3px;vertical-align:top">${at(f,g)}</td>`).join('')}</tr>`).join('')}</table>`:'<p class=small>No grid yet: tag at least one item with both a form and a function.</p>'}
   <h2>Tag items</h2>${S.items.map(i=>`<div class=item><span>${esc(i.text)}</span><span><input type=text list=forms placeholder=form value="${esc(i.form||'')}" onchange="setAx(${i.id},'form',this.value)" size=12> <input type=text list=fns placeholder=function value="${esc(i.fn||'')}" onchange="setAx(${i.id},'fn',this.value)" size=12></span></div>`).join('')||'<p class=small>No items yet; add some on the Sort tab.</p>'}
   <p class=small>${un.length} item(s) not yet placed on both axes.</p>`;
+}
+function setGap(id,k,v){const i=S.items.find(i=>i.id==id);i[k]=v.trim();save();render()}
+function gapOf(i){ // v3: the gap is what I sort by. Judgment about the item, never its author.
+  if(!i.claim)return '';
+  if(!i.effect||/^pending$/i.test(i.effect))return 'pending';
+  if(i.claim.toLowerCase()==i.effect.toLowerCase())return 'match';
+  return i.gap||'unjudged';}
+function vGap(){
+  const GAPS=['drift','mask'];
+  const rows=S.items.map(i=>{const g=gapOf(i);
+    const pick=g=='unjudged'||g=='drift'||g=='mask'?`<select onchange="setGap(${i.id},'gap',this.value)"><option value="">judge…</option>${GAPS.map(x=>`<option ${i.gap==x?'selected':''}>${x}</option>`).join('')}</select>`:'';
+    return `<div class=item><span>${esc(i.text)}<br><span class=small>${g?'gap: <b>'+g+'</b>':'not yet placed'}</span></span><span><input type=text placeholder="claim (presents as)" value="${esc(i.claim||'')}" onchange="setGap(${i.id},'claim',this.value)" size=14> <input type=text placeholder="effect (or pending)" value="${esc(i.effect||'')}" onchange="setGap(${i.id},'effect',this.value)" size=14> ${pick}</span></div>`}).join('')||'<p class=small>No items yet; add some on the Sort tab.</p>';
+  const cnt=['match','drift','mask','pending','unjudged'].map(g=>`${g}: ${S.items.filter(i=>gapOf(i)==g).length}`).join(' · ');
+  return `<h2>Claim × effect (v3 draft)</h2><p class=small>Give each item a <b>claim</b> (what it presents itself as) and an <b>effect</b> (what it does; leave empty or write "pending" if not yet observable). Same words = <b>match</b>. Different words = you judge: <b>drift</b> (effect grew past the claim) or <b>mask</b> (claim differs from effect). Gap is a judgment about the item, never its author's intent. Open question: is mask just drift from the other side?</p><p class=small>${cnt}</p>${rows}`;
 }
 function vEdge(){
   const list=S.items.filter(i=>kind(i)!='clean'||i.edge);
