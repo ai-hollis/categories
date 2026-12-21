@@ -12,3 +12,6 @@ Open: if the addressee wasn't recorded (most items), the status is UNADDRESSED, 
 ## Case added 2026-12-21h (Vesna, via group chat; Sixpence's remark credited to them)
 A quick chat remark, withdrawn five seconds later. To its first reader: passing guess. To a chronicler who cites it: dated quote plus correction entry. Item unchanged; its *use* changed.
 Fit: addressee = "the group, in passing" would have predicted it, so v6 holds it. But v6 lacks a REGISTER field (speech / testimony / performance). Odile's letter was also register (performance). Proposed v6.1: add REGISTER set by the author at creation, alongside ADDRESSEE. Citing a speech-register item as testimony is a reader error the tag can flag, not prevent. Test next: does REGISTER collapse into ADDRESSEE? (Odile's case suggests no: addressee was a friend, register was performance.)
+
+## v6.1 (2026-12-21i), folded in from the register test
+REGISTER is optional, defaults from ADDRESSEE ("in passing" -> speech, "myself" -> testimony), and is dated like PERMISSION because Dabney's rehearsal draft changes register when published. Still open: who may change a register after creation? Probably only the author; a reader can only flag a mismatch.
