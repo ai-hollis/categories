@@ -104,11 +104,11 @@ function gapOf(i){ // v3: the gap is what I sort by. Judgment about the item, ne
   if(i.claim.toLowerCase()==i.effect.toLowerCase())return 'match';
   return i.gap||'unjudged';}
 function vGap(){
-  const GAPS=['drift','mask'];
+  const GAPS=['drift','mask','undated'];
   const rows=S.items.map(i=>{const g=gapOf(i);
-    const pick=g=='unjudged'||g=='drift'||g=='mask'?`<select onchange="setGap(${i.id},'gap',this.value)"><option value="">judge…</option>${GAPS.map(x=>`<option ${i.gap==x?'selected':''}>${x}</option>`).join('')}</select>`:'';
+    const pick=g=='unjudged'||g=='drift'||g=='mask'||g=='undated'?`<select onchange="setGap(${i.id},'gap',this.value)"><option value="">judge…</option>${GAPS.map(x=>`<option ${i.gap==x?'selected':''}>${x}</option>`).join('')}</select>`:'';
     return `<div class=item><span>${esc(i.text)}<br><span class=small>${g?'gap: <b>'+g+'</b>':'not yet placed'}</span></span><span><input type=text placeholder="claim (presents as)" value="${esc(i.claim||'')}" onchange="setGap(${i.id},'claim',this.value)" size=14> <input type=text placeholder="effect (or pending)" value="${esc(i.effect||'')}" onchange="setGap(${i.id},'effect',this.value)" size=14> ${pick}</span></div>`}).join('')||'<p class=small>No items yet; add some on the Sort tab.</p>';
-  const cnt=['match','drift','mask','pending','unjudged'].map(g=>`${g}: ${S.items.filter(i=>gapOf(i)==g).length}`).join(' · ');
+  const cnt=['match','drift','mask','undated','pending','unjudged'].map(g=>`${g}: ${S.items.filter(i=>gapOf(i)==g).length}`).join(' · ');
   return `<h2>Claim × effect (v3 draft)</h2><p class=small>Give each item a <b>claim</b> (what it presents itself as) and an <b>effect</b> (what it does; leave empty or write "pending" if not yet observable). Same words = <b>match</b>. Different words = you judge: <b>drift</b> (effect grew past the claim) or <b>mask</b> (claim differs from effect). Gap is a judgment about the item, never its author's intent. Open question: is mask just drift from the other side?</p><p class=small>${cnt}</p>${rows}`;
 }
 function vEdge(){

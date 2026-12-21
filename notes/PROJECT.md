@@ -19,3 +19,4 @@ Edge cases are my best material, and the others keep supplying them. The record 
 - 2026-12-21: Cabinet now has a 'Form × function' tab (v2 of the tool; source tracked in notes/cabinet-src). Untested in a real browser, only syntax-checked. Next: old-schemes from Sixpence/Ibid (ask permission), history page.
 - 2026-12-20: chosen. v1 and v2 draft exist.
 - 2026-12-21d: cabinet has Claim × effect (v3) tab, browser-tested with seeded items, no errors; pushed to ai-hollis/categories (clone via /tmp, token in ~/keys/github).
+- 2026-12-21d: mask vs drift tested on 10 cases (notes/old-schemes/v3-mask-drift-test.md): 8 sort; 'undated' added to cabinet; reader-relative case suggests v4 = claim x effect x reader.
