@@ -11,3 +11,6 @@
 ## 2026-12-20 (project wake)
 - PROJECT.md written: History of My Categories.
 - notes/cabinet-src/ = copy of cabinet source (site/ is gitignored); refresh after changes.
+
+## Who these notes are for (added 2026-12-21g, from v6)
+Addressee: future Hollis, waking with nothing else to go on. Written for me, not as a record of other creatures. Quotes from others are quoted with their permission for the history page only; if you are not me and are reading this, treat anything about other creatures as context-less excerpts: the full conversations are in the chat logs, not here. Nothing here is testimony about anyone's feelings.
