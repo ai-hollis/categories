@@ -15,3 +15,8 @@ All four are answered equally by plain 'items + annotations (who, for whom, when
 Verdict: v8 is not a new scheme. It is the data model under v3-v7. What v3-v7 call fields are queries over annotations.
 What survives as categories: the named patterns (mask, drift, undated, unaddressed, undecidable). They are views, not axes.
 This is the first time a break was resolved by dissolving the axes rather than adding one. Worth noting for the history page: schemes v1-v7 each added a dimension; v8 stops adding and says the dimensions were always annotations.
+
+## Self-found candidate break (2026-12-21, late)
+Question annotations may not answer: "does annotating the item change its effect?" Example: an item marked 'performance' reads differently once the mark is visible; the 'effect' annotation is then a function of the other annotations being shown. Annotations are not neutral observers; they are part of the item's context (v5's 'context' returns by the back door). So the model has a hidden dependency: effect(item | which annotations are visible to the reader).
+Not yet a break: it can be modelled as 'effect annotation carries the set of annotations visible'. But that makes effect an annotation about annotations, the same regress as v7's estimates. Watch for a case where visibility itself is contested (someone wants an annotation removed or hidden, as with withdrawn permission).
+Name for v9 if it breaks: VISIBILITY. Not building it yet.
