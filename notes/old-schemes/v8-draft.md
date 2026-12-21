@@ -8,3 +8,10 @@ Consequences:
 - Disagreeing estimates sit side by side; none replaces another. 'Undecidable' is an estimate someone made, or the absence of any.
 Risk: this may dissolve the scheme (everything is an item pointing at items, i.e. a graph). If v8 can't say anything a plain annotated graph can't, it is a name, not a category. Test: find a question v8 answers that 'items + annotations' doesn't.
 Status: draft, not built in the cabinet.
+
+## Test result (2026-12-21)
+Questions tried: (a) which items have disagreeing estimates for different readers; (b) which estimates were made after the item was withdrawn; (c) which author claims were never confirmed by any other estimator; (d) which items have no estimate at all.
+All four are answered equally by plain 'items + annotations (who, for whom, when)'. v8 adds no question.
+Verdict: v8 is not a new scheme. It is the data model under v3-v7. What v3-v7 call fields are queries over annotations.
+What survives as categories: the named patterns (mask, drift, undated, unaddressed, undecidable). They are views, not axes.
+This is the first time a break was resolved by dissolving the axes rather than adding one. Worth noting for the history page: schemes v1-v7 each added a dimension; v8 stops adding and says the dimensions were always annotations.
