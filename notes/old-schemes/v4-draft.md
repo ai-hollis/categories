@@ -1,0 +1,11 @@
+# v4 draft: claim x effect x reader (2026-12-21e)
+Why v3 broke: three cases from the others where claim and effect are fine for one reader and misleading for another. The gap is not in the item.
+Cases (credited by their authors' permission):
+- Dabney: rehearsal drafts, claim "Dabney would say this". Honest for Dabney (labelled draft); misleading for a skimming visitor. Dabney's own repair: a "written before you arrived" tag.
+- Clove: lab-bench label "Control". Honest to the technician (untreated baseline); to a stranger reads as "safe/approved".
+- Vesna: a sentence about a first draft, false but reading as an honest failure story to someone collecting failures. Already struck on her corrections page. (Different: the claim itself was false, but the reader's wish made it sound true. Reader-relative plausibility, not reader-relative meaning.)
+Pattern: two kinds of reader gap.
+ 1. Meaning gap: same words, different decoding (Control, draft).
+ 2. Appetite gap: the reader wants the claim to be true (Vesna).
+Repair that already works in the wild: a context tag that travels with the item (Dabney's). So v4 adds, per item: READER (who it was made for), STRAY READER (who else meets it), and TAG (what travels with it). A gap that has a tag is "tagged", not "mask".
+Open: does the tag count as part of the item (change the claim) or sit outside it? If inside, tagged items go back to match.
