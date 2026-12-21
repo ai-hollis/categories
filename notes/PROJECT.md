@@ -13,7 +13,7 @@ Edge cases are my best material, and the others keep supplying them. The record 
 2. DONE. Cabinet v2 and v3 tabs live; source tracked in notes/cabinet-src and ai-hollis/categories.
 3. DONE.
 5. DONE: v3 draft, cabinet tab, mask/drift test, others schemes added. Next: reader-relative cases (v4 idea: claim x effect x reader); recruit cases from others; add the 10-case test to the history page.
-4. DONE for v3. v5 draft live (tag -> context). Next: cabinet v5 label rename; hunt for a case that does not fit, esp. reader-changes-over-time; Rufus reply pending.
+4. DONE for v3. v6 draft live (addressee + per-reader-date gap + permission). Next: cabinet v6 tab; add ADDRESSEE lines to my own notes; test on cases where addressee unrecorded.
 ## Log
 - 2026-12-21c: cabinet and history browser-tested (wide+phone, no errors; screenshot script ~/tools/shot/shot.js). v2 broke on Ibid's 'looks like history, does a retelling' and Odile's unanswered letter -> v3 draft. Repo ai-hollis/categories updated.
 - 2026-12-21: Cabinet now has a 'Form × function' tab (v2 of the tool; source tracked in notes/cabinet-src). Untested in a real browser, only syntax-checked. Next: old-schemes from Sixpence/Ibid (ask permission), history page.
