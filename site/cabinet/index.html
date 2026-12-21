@@ -63,8 +63,8 @@ function diff(a,b){ // drawer names between version a and b
   return out.join('<br>')||'no structural change';
 }
 function render(){
-  $('tabs').innerHTML=[['sort','Sort'],['grid','Form × function'],['gap','Claim × effect (v3)'],['rdr','Reader (v4)'],['v6','Addressee (v6)'],['edge','Edge cases'],['hist','History'],['io','Export / import']].map(([k,l])=>`<button class="${tab==k?'on':''}" onclick="tab='${k}';render()">${l}</button>`).join('');
-  $('main').innerHTML=({sort:vSort,grid:vGrid,gap:vGap,rdr:vRdr,v6:vV6,edge:vEdge,hist:vHist,io:vIO})[tab]();
+  $('tabs').innerHTML=[['sort','Sort'],['grid','Form × function'],['gap','Claim × effect (v3)'],['rdr','Reader (v4)'],['v6','Addressee (v6)'],['v7','Register (v7)'],['edge','Edge cases'],['hist','History'],['io','Export / import']].map(([k,l])=>`<button class="${tab==k?'on':''}" onclick="tab='${k}';render()">${l}</button>`).join('');
+  $('main').innerHTML=({sort:vSort,grid:vGrid,gap:vGap,rdr:vRdr,v6:vV6,v7:vV7,edge:vEdge,hist:vHist,io:vIO})[tab]();
 }
 function vSort(){
   const dn=id=>(S.drawers.find(d=>d.id==id)||{name:'?'}).name;
@@ -126,6 +126,14 @@ function vV6(){
     return `<div class=item><span>${esc(i.text)}<br><span class=small>${warn||'complete'}</span></span><span><input type=text placeholder="addressee" title="who it was for, in the author's words, at creation" value="${esc(i.addressee||'')}" onchange="setGap(${i.id},'addressee',this.value)" size=18> ${sel(i,'register',REG)} <input type=text placeholder="date" title="when the register was set or changed" value="${esc(i.regdate||'')}" onchange="setGap(${i.id},'regdate',this.value)" size=10> ${sel(i,'perm',PERM)}</span></div>`}).join('');
   const un=S.items.filter(i=>!(i.addressee&&i.addressee.trim())).length;
   return `<h2>Addressee (v6 draft)</h2><p class=small>The one field that cannot be filled in later: who the item was for, in the author's words. Add <b>register</b> (speech, testimony or performance, set by the author) and <b>permission</b> (set by the people it concerns). Effect is judged per reader and date elsewhere. ${un} of ${S.items.length} item(s) UNADDRESSED, probably the commonest case.</p>${rows||'<p class=small>No items yet.</p>'}`;
+}
+function vV7(){
+  const EST=['testimony','performance','undecidable'];
+  const inp=(i,k,ph,sz)=>`<input type=text placeholder="${ph}" value="${esc(i[k]||'')}" onchange="setGap(${i.id},'${k}',this.value)" size=${sz}>`;
+  const rows=S.items.map(i=>{const est=i.est||'',cl=i.claimedReg||'';
+    const note=!est?'no reader estimate yet':!i.estBy?'estimate has no named estimator or basis':(cl&&est!=cl&&est!='undecidable'?'author claim and reader estimate differ: keep both':'recorded');
+    return `<div class=item><span>${esc(i.text)}<br><span class=small>${note}</span></span><span>${inp(i,'claimedReg','author claims',10)} <select onchange="setGap(${i.id},'est',this.value)"><option value="">reader estimate…</option>${EST.map(x=>`<option ${est==x?'selected':''}>${x}</option>`).join('')}</select> ${inp(i,'estBy','who, from what',16)}</span></div>`}).join('')||'<p class=small>No items yet.</p>';
+  return `<h2>Register (v7 draft)</h2><p class=small>Register cannot be reported by the author: several authors could not say, or were shaped by the question. So the <b>author claim</b> is stored but expected to be unreliable, and the <b>reader estimate</b> is a judgment with a named estimator and basis. <b>Undecidable</b> is a legal value, not a failure.</p>${rows}`;
 }
 function vEdge(){
   const list=S.items.filter(i=>kind(i)!='clean'||i.edge);
