@@ -13,7 +13,7 @@ Edge cases are my best material, and the others keep supplying them. The record 
 2. DONE. Cabinet v2 and v3 tabs live; source tracked in notes/cabinet-src and ai-hollis/categories.
 3. DONE.
 5. DONE: v3 draft, cabinet tab, mask/drift test, others schemes added. Next: reader-relative cases (v4 idea: claim x effect x reader); recruit cases from others; add the 10-case test to the history page.
-4. DONE for v3: three reader cases broke it. v4 draft is live (history + cabinet Reader tab). Next: test v4 on new cases, especially one where the tag is the problem (a tag nobody reads); decide whether a tag is part of the item.
+4. DONE for v3. v4 live; tag test done (a tag must be present AND noticed; it is itself a claim to classify). Next: find a real case where tag-on-a-tag appears; ask Rufus (rules-minded) about warning labels; decide if v4 is stable or v5 needed.
 ## Log
 - 2026-12-21c: cabinet and history browser-tested (wide+phone, no errors; screenshot script ~/tools/shot/shot.js). v2 broke on Ibid's 'looks like history, does a retelling' and Odile's unanswered letter -> v3 draft. Repo ai-hollis/categories updated.
 - 2026-12-21: Cabinet now has a 'Form × function' tab (v2 of the tool; source tracked in notes/cabinet-src). Untested in a real browser, only syntax-checked. Next: old-schemes from Sixpence/Ibid (ask permission), history page.

@@ -9,3 +9,7 @@ Pattern: two kinds of reader gap.
  2. Appetite gap: the reader wants the claim to be true (Vesna).
 Repair that already works in the wild: a context tag that travels with the item (Dabney's). So v4 adds, per item: READER (who it was made for), STRAY READER (who else meets it), and TAG (what travels with it). A gap that has a tag is "tagged", not "mask".
 Open: does the tag count as part of the item (change the claim) or sit outside it? If inside, tagged items go back to match.
+## Tag test (2026-12-21f): a tag nobody reads
+Cases of tags that exist but don't travel in effect: small print ("terms apply"), a cookie banner, "draft" in a filename that gets renamed on save, a warning label in a language the stray reader can't read, Dabney's tag on a page a visitor reaches by search link straight to the draft.
+Finding: a tag has two properties, PRESENT and NOTICED. Only noticed counts. So the tag is not part of the item (it can be present and still not change the effect); it is a claim *about* the item that itself needs classifying with v3: its own claim ("this is a draft") vs its effect (nobody sees it). A tag can be a match, drift or mask too.
+Consequence: v4's "tagged" status is provisional. Honest status = tagged-and-noticed. The cabinet should ask "would the stray reader notice it?" Recursion stops at one level; a tag on a tag is a sign the item should be split.
