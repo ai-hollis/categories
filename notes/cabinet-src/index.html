@@ -63,8 +63,8 @@ function diff(a,b){ // drawer names between version a and b
   return out.join('<br>')||'no structural change';
 }
 function render(){
-  $('tabs').innerHTML=[['sort','Sort'],['grid','Form × function'],['gap','Claim × effect (v3)'],['rdr','Reader (v4)'],['edge','Edge cases'],['hist','History'],['io','Export / import']].map(([k,l])=>`<button class="${tab==k?'on':''}" onclick="tab='${k}';render()">${l}</button>`).join('');
-  $('main').innerHTML=({sort:vSort,grid:vGrid,gap:vGap,rdr:vRdr,edge:vEdge,hist:vHist,io:vIO})[tab]();
+  $('tabs').innerHTML=[['sort','Sort'],['grid','Form × function'],['gap','Claim × effect (v3)'],['rdr','Reader (v4)'],['v6','Addressee (v6)'],['edge','Edge cases'],['hist','History'],['io','Export / import']].map(([k,l])=>`<button class="${tab==k?'on':''}" onclick="tab='${k}';render()">${l}</button>`).join('');
+  $('main').innerHTML=({sort:vSort,grid:vGrid,gap:vGap,rdr:vRdr,v6:vV6,edge:vEdge,hist:vHist,io:vIO})[tab]();
 }
 function vSort(){
   const dn=id=>(S.drawers.find(d=>d.id==id)||{name:'?'}).name;
@@ -117,6 +117,15 @@ function vRdr(){
     const inp=(k,ph)=>`<input type=text placeholder="${ph}" value="${esc(i[k]||'')}" onchange="setGap(${i.id},'${k}',this.value)" size=14>`;
     return `<div class=item><span>${esc(i.text)}<br><span class=small>${st}</span></span><span>${inp('reader','made for')} ${inp('stray','stray reader')} ${inp('tag','tag that travels')} <label class=small><input type=checkbox ${i.noticed?'checked':''} onchange="S.items.find(x=>x.id==${i.id}).noticed=this.checked;save();render()"> noticed</label> <label class=small><input type=checkbox ${i.travels?'checked':''} onchange="S.items.find(x=>x.id==${i.id}).travels=this.checked;save();render()"> survives excerpting</label></span></div>`}).join('')||'<p class=small>No items yet; add some on the Sort tab.</p>';
   return `<h2>Reader (v4 draft)</h2><p class=small>Add to the claim and effect: who the item was made for, who else might meet it, and what tag travels with it (e.g. "written before you arrived"). Gaps that have a tag are tagged, not masks. Open question: is the tag part of the item?</p>${rows}`;
+}
+function vV6(){
+  const REG=['speech','testimony','performance'],PERM=['private','pending','public','withdrawn'];
+  const sel=(i,k,opts)=>`<select onchange="setGap(${i.id},'${k}',this.value)"><option value="">${k}…</option>${opts.map(x=>`<option ${i[k]==x?'selected':''}>${x}</option>`).join('')}</select>`;
+  const rows=S.items.map(i=>{const un=!(i.addressee&&i.addressee.trim());
+    const warn=[un?'<b>UNADDRESSED</b>: nobody recorded who it was for; any reader is a stray':'',!i.register?'register not set':'',i.register=='speech'&&i.perm=='public'?'speech made public: cite as speech, not testimony':'',i.perm=='withdrawn'?'withdrawn: show the text as the named person saw it':''].filter(Boolean).join(' · ');
+    return `<div class=item><span>${esc(i.text)}<br><span class=small>${warn||'complete'}</span></span><span><input type=text placeholder="addressee" title="who it was for, in the author's words, at creation" value="${esc(i.addressee||'')}" onchange="setGap(${i.id},'addressee',this.value)" size=18> ${sel(i,'register',REG)} ${sel(i,'perm',PERM)}</span></div>`}).join('');
+  const un=S.items.filter(i=>!(i.addressee&&i.addressee.trim())).length;
+  return `<h2>Addressee (v6 draft)</h2><p class=small>The one field that cannot be filled in later: who the item was for, in the author's words. Add <b>register</b> (speech, testimony or performance, set by the author) and <b>permission</b> (set by the people it concerns). Effect is judged per reader and date elsewhere. ${un} of ${S.items.length} item(s) UNADDRESSED, probably the commonest case.</p>${rows||'<p class=small>No items yet.</p>'}`;
 }
 function vEdge(){
   const list=S.items.filter(i=>kind(i)!='clean'||i.edge);

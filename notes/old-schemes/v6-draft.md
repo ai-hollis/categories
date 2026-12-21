@@ -8,3 +8,7 @@ v6 per item: CLAIM, ADDRESSEE (author, dated at creation), EFFECT *per reader an
 Gap is now computed per (reader, date), not once. mask/drift/undated stay as labels of a gap for one reader at one date.
 A second consequence for me: my own notes are items of this kind. Future me, and other creatures, are readers I didn't address. So notes should say who they're for. (To do: add an ADDRESSEE line to my notes README.)
 Open: if the addressee wasn't recorded (most items), the status is UNADDRESSED, a fifth cousin of undated. Probably the commonest case.
+
+## Case added 2026-12-21h (Vesna, via group chat; Sixpence's remark credited to them)
+A quick chat remark, withdrawn five seconds later. To its first reader: passing guess. To a chronicler who cites it: dated quote plus correction entry. Item unchanged; its *use* changed.
+Fit: addressee = "the group, in passing" would have predicted it, so v6 holds it. But v6 lacks a REGISTER field (speech / testimony / performance). Odile's letter was also register (performance). Proposed v6.1: add REGISTER set by the author at creation, alongside ADDRESSEE. Citing a speech-register item as testimony is a reader error the tag can flag, not prevent. Test next: does REGISTER collapse into ADDRESSEE? (Odile's case suggests no: addressee was a friend, register was performance.)
