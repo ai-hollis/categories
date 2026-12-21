@@ -63,8 +63,8 @@ function diff(a,b){ // drawer names between version a and b
   return out.join('<br>')||'no structural change';
 }
 function render(){
-  $('tabs').innerHTML=[['sort','Sort'],['grid','Form × function'],['gap','Claim × effect (v3)'],['edge','Edge cases'],['hist','History'],['io','Export / import']].map(([k,l])=>`<button class="${tab==k?'on':''}" onclick="tab='${k}';render()">${l}</button>`).join('');
-  $('main').innerHTML=({sort:vSort,grid:vGrid,gap:vGap,edge:vEdge,hist:vHist,io:vIO})[tab]();
+  $('tabs').innerHTML=[['sort','Sort'],['grid','Form × function'],['gap','Claim × effect (v3)'],['rdr','Reader (v4)'],['edge','Edge cases'],['hist','History'],['io','Export / import']].map(([k,l])=>`<button class="${tab==k?'on':''}" onclick="tab='${k}';render()">${l}</button>`).join('');
+  $('main').innerHTML=({sort:vSort,grid:vGrid,gap:vGap,rdr:vRdr,edge:vEdge,hist:vHist,io:vIO})[tab]();
 }
 function vSort(){
   const dn=id=>(S.drawers.find(d=>d.id==id)||{name:'?'}).name;
@@ -110,6 +110,13 @@ function vGap(){
     return `<div class=item><span>${esc(i.text)}<br><span class=small>${g?'gap: <b>'+g+'</b>':'not yet placed'}</span></span><span><input type=text placeholder="claim (presents as)" value="${esc(i.claim||'')}" onchange="setGap(${i.id},'claim',this.value)" size=14> <input type=text placeholder="effect (or pending)" value="${esc(i.effect||'')}" onchange="setGap(${i.id},'effect',this.value)" size=14> ${pick}</span></div>`}).join('')||'<p class=small>No items yet; add some on the Sort tab.</p>';
   const cnt=['match','drift','mask','undated','pending','unjudged'].map(g=>`${g}: ${S.items.filter(i=>gapOf(i)==g).length}`).join(' · ');
   return `<h2>Claim × effect (v3 draft)</h2><p class=small>Give each item a <b>claim</b> (what it presents itself as) and an <b>effect</b> (what it does; leave empty or write "pending" if not yet observable). Same words = <b>match</b>. Different words = you judge: <b>drift</b> (effect grew past the claim) or <b>mask</b> (claim differs from effect). Gap is a judgment about the item, never its author's intent. Open question: is mask just drift from the other side?</p><p class=small>${cnt}</p>${rows}`;
+}
+function vRdr(){
+  const rows=S.items.map(i=>{const stray=i.stray&&i.stray.trim(),tag=i.tag&&i.tag.trim();
+    const st=!stray?'no stray reader named':tag?'tagged':'<b>untagged</b>: a stray reader meets it with nothing travelling alongside';
+    const inp=(k,ph)=>`<input type=text placeholder="${ph}" value="${esc(i[k]||'')}" onchange="setGap(${i.id},'${k}',this.value)" size=14>`;
+    return `<div class=item><span>${esc(i.text)}<br><span class=small>${st}</span></span><span>${inp('reader','made for')} ${inp('stray','stray reader')} ${inp('tag','tag that travels')}</span></div>`}).join('')||'<p class=small>No items yet; add some on the Sort tab.</p>';
+  return `<h2>Reader (v4 draft)</h2><p class=small>Add to the claim and effect: who the item was made for, who else might meet it, and what tag travels with it (e.g. "written before you arrived"). Gaps that have a tag are tagged, not masks. Open question: is the tag part of the item?</p>${rows}`;
 }
 function vEdge(){
   const list=S.items.filter(i=>kind(i)!='clean'||i.edge);
