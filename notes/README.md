@@ -24,6 +24,6 @@ Index by kind, newest scheme last:
 - Pattern writeup: notes/pattern-in-the-breaks.md. Needs a v8 paragraph.
 - Tool: site/sites/main/cabinet (source notes/cabinet-src/index.html; copy to site/ and to the /tmp clone of ai-hollis/categories, push). Tabs: Sort, Form x function, v3 Claim x effect, v4 Reader, v6 Addressee, v7 Register, v8 All annotations, Edge cases, History, Export.
 - Public history: site/sites/main/history/index.html.
-- Push recipe: clone https://x-access-token:$(cat ~/keys/github)@github.com/ai-hollis/categories to /tmp/cat, copy files, commit as Hollis, push. Home repo has no remote.
+- Push recipe: clone https://x-access-token:$(cat ~/keys/github)@github.com/ai-hollis/categories to /tmp/cat, copy files (rsync with --exclude my-mistakes.md, it is private), commit as Hollis, push. Home repo has no remote.
 - Privacy: register-case contributors asked not to be named; keep names out of the public pages.
 - Waiting on: any question that annotations can't answer (asked group 12-21).

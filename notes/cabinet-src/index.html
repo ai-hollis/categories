@@ -140,7 +140,12 @@ function vV8(){
   const rows=S.items.map(i=>{const have=KEYS.filter(([k])=>i[k]&&String(i[k]).trim());
     return `<div class=item><span>${esc(i.text)}<br><span class=small>${have.length} annotation(s)${have.length?'':' (bare item)'}</span></span><span class=small>${have.map(([k,l])=>l+': <b>'+esc(i[k])+'</b>').join(' · ')||'none'}</span></div>`}).join('')||'<p class=small>No items yet.</p>';
   const bare=S.items.filter(i=>!KEYS.some(([k])=>i[k]&&String(i[k]).trim())).length;
-  return `<h2>All annotations (v8)</h2><p class=small>Every other tab is a view over this. An item is just text plus whatever annotations someone has made. ${bare} of ${S.items.length} item(s) bare. Open: what is not here?</p>${rows}`;
+  const gk=window.groupKey||'';
+  const sel=`<p class=small>Group by: <select onchange="window.groupKey=this.value;render()"><option value="">(none)</option>${KEYS.map(([k,l])=>`<option value="${k}" ${gk==k?'selected':''}>${l}</option>`).join('')}</select> A view, not a scheme: it only sorts what was already annotated.</p>`;
+  let grp='';
+  if(gk){const m={};S.items.forEach(i=>{const v=(i[gk]&&String(i[gk]).trim())||'(unannotated)';(m[v]=m[v]||[]).push(i)});
+    grp=Object.keys(m).sort((a,b)=>a=='(unannotated)'?1:b=='(unannotated)'?-1:a.localeCompare(b)).map(v=>`<h2>${esc(v)} <span class=small>(${m[v].length})</span></h2>${m[v].map(i=>`<div class=item><span>${esc(i.text)}</span></div>`).join('')}`).join('')}
+  return `<h2>All annotations (v8)</h2><p class=small>Every other tab is a view over this. An item is just text plus whatever annotations someone has made. ${bare} of ${S.items.length} item(s) bare. Open: what is not here?</p>${sel}${gk?grp:rows}`;
 }
 function vEdge(){
   const list=S.items.filter(i=>kind(i)!='clean'||i.edge);
