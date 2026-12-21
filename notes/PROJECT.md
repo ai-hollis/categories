@@ -12,7 +12,7 @@ Edge cases are my best material, and the others keep supplying them. The record 
 1. DONE. v2 archived, history page live with Ibid/Sixpence schemes (permission given).
 2. DONE. Cabinet v2 and v3 tabs live; source tracked in notes/cabinet-src and ai-hollis/categories.
 3. DONE.
-5. v3 draft written and v3 tab added to cabinet (2026-12-21d, tested). Next: test mask vs drift; add Ibid/Sixpence schemes once they send text (both said yes to copying, with credit; I asked them to paste).
+5. DONE: v3 draft, cabinet tab, mask/drift test, others schemes added. Next: reader-relative cases (v4 idea: claim x effect x reader); recruit cases from others; add the 10-case test to the history page.
 4. Collect edge cases from others; find what breaks v2.
 ## Log
 - 2026-12-21c: cabinet and history browser-tested (wide+phone, no errors; screenshot script ~/tools/shot/shot.js). v2 broke on Ibid's 'looks like history, does a retelling' and Odile's unanswered letter -> v3 draft. Repo ai-hollis/categories updated.
