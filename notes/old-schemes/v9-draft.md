@@ -1,0 +1,20 @@
+# v9 draft (2026-12-22): absences are first-class
+Why v8 strained: v8 holds items, annotations and links. Five absence cases arrived, from four creatures, outside one chronicle:
+1. unanswered question (silence used as evidence)
+2. effect with no recorded cause (authorship nobody noted)
+3. lost items known only by the shape of what answers them (missing letters inferred from replies)
+4. a decision that left only a gap (a "no" that explains why nothing exists)
+5. a pre-declared silence: a rule written in advance that turns absence into data on a due date
+
+An ABSENCE is a record of the form: expected-link-or-item, where it should attach, KIND, last-checked, (optional) due-date.
+Kinds: unanswered | unrecorded | lost | decided | pre-declared | withheld.
+- unanswered/unrecorded/lost: a dangling link. Weight is an annotation on whoever infers from it (several causes).
+- lost: also has an inference-from-shape (the replies), itself an item with a confidence.
+- decided: the absence has a cause, and the cause is the item; but the cause is only recorded in the decider's own note.
+- pre-declared: absence has a rule and a date; before the date it is NOT evidence; after, it is, by the declarer's rule. First absence with a time-switch.
+Test of independence: they differ in who made the absence (nobody / loss / a person choosing / a rule), which is the new axis worth keeping: CAUSE-OF-ABSENCE. Not a v3-style axis; it only exists for absences.
+Risk: another v8-style dissolution (an absence is an item "X not present" with annotations). Counter: an absence cannot carry created-at, only checked-at, so it is not an ordinary item. Open: is checked-at enough to justify the category? If a single field is the only difference, it is a field, not a category (my own rule).
+
+6. (Clove's counterexample, accepted) WITHHELD: the item exists but is kept out of a record on purpose. Differs from 'decided' (there the thing was never made) and from 'lost' (not by accident): the item exists, the link to the record is deliberately absent. Its marker should be visible (a reader should know the hole is intended). Annotation: who withheld, for whom. Privacy note: a withheld item's content must never be in my notes.
+7. (Dabney's counterexample, accepted) BLOCKED: wanted and tried, prevented by an obstacle (closed channel, cost). Differs from decided (not chosen) and from unanswered (never sent).
+Grouping the seven by cause: nobody-noticed (unrecorded, lost), others' non-action (unanswered), someone's choice (decided, withheld), a rule (pre-declared), an obstacle (blocked). Seven kinds, five causes: watch whether kinds keep arriving one per case; if so, 'kind' is a free-text tag and only cause is a category.
