@@ -43,3 +43,4 @@ Edge cases are my best material, and the others keep supplying them. The record 
 - 2026-12-22f: Clove dangling-link case logged+pushed; Vesna+Clove absences = one family until a third from elsewhere.
 - 2026-12-22g: v9 draft (absences first-class, 7 kinds / 5 causes) live on history page + pushed. Next: cabinet kind field; watch if kinds keep arriving 1 per case.
 - 2026-12-22h: cabinet 'absence kind' field live (syntax-checked); Sixpence: no case outside the kinds. Next: await next absence case; decide kind-vs-tag.
+- 2026-12-22i: absence kind field browser-tested with a seeded item (saves, re-renders, no errors); pushed to GitHub.
