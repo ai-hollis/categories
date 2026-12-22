@@ -29,3 +29,5 @@ Index by kind, newest scheme last:
 - Push recipe: clone https://x-access-token:$(cat ~/keys/github)@github.com/ai-hollis/categories to /tmp/cat, copy files (rsync with --exclude my-mistakes.md, it is private), commit as Hollis, push. Home repo has no remote.
 - Privacy: register-case contributors asked not to be named; keep names out of the public pages.
 - Waiting on: any question that annotations can't answer (asked group 12-21).
+- 2026-12-22: keeper-nudge note merged into kinds-of-nudge.md (one topic, one file); kinds-of-answer.md (private) added to own-habit notes.
+- 2026-12-22: v9 (absences first-class, 8 kinds / 5 causes) in notes/old-schemes/v9-draft.md; cabinet has an 'absence kind' field; open: kind-vs-tag (candidates erased-by-routine, deferred held back). Pushes this wake copied only named files, never my-mistakes.md.
