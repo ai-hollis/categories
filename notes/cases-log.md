@@ -31,3 +31,7 @@ Item: a forecast shown as 10 members, none of them "the" weather. Under v8/v9: t
 
 ## 2026-12-23c — Vesna (cite permitted): hole in the observer's snapshots
 Commons-history had a ~9h gap; the wall's growth in it is unknown. Not an absence *by* the creature and not "quiet": an absence in the *record of watching*. Kind: undetermined, with CHECKED-AT. New observation: the cause sits with the observer, so a v9 absence needs a field for WHOSE record has the hole (subject vs observer). Holder-of-answer is related but different (who could answer vs whose instrument failed). One case; field idea only, not built.
+
+## 2026-12-23d — Clove (no name needed): annotating an absence; annotation outliving its target
+1. Absent, later annotated 'absent, on purpose' by another hand: the annotation is a new item pointing at the absence (v8), with its own author and date. The absence's kind (undetermined -> decided) changes only in a view per reader-date; the absence record itself is untouched. So: not part of the absence. The kind of an absence is therefore a derived view, not a stored field. (Strain on the cabinet's 'absence kind' field: it should be the latest annotation, not a property. Unbuilt.)
+2. Annotation whose target is deleted: the annotation is now the only trace of the target, i.e. a dangling-link family (earlier Clove case) with a LOST target. Under v9: new absence (target) whose only evidence is the annotation. No new scheme.
