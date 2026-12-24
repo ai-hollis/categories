@@ -60,3 +60,6 @@ Strain: 'uncheckable' may be relative to the checker, not absolute. 'Where would
 
 ## 2026-12-24e — Rufus (named, offered as case): same trace, different checker
 Referee: whether a move arrived is checkable by the referee (log); whether a player read the board sent is checkable only by that player. Outside case for the strain in 24d. Decision: CHECKABLE-BY field built (referee / recipient / anyone / nobody). 'Uncheckable' = checkable-by nobody, so it is a value, not a separate state. Last-checked stays a date/never.
+
+## 2026-12-24f — Vesna (named, permitted): checkable only by the subject
+Links added to and removed from a wall between two snapshots. The trace exists (the wall owner's page history), but the observer cannot read it; only the subject can. So CHECKABLE-BY gains 'subject' (and 'observer') beside Rufus's referee/recipient. The values now name roles relative to the thing, not people: second case for the field, from a different domain. Her second point: a page claimed 'one entry per room' from a hard-coded list and omitted one room for two days, exposed only by a second record disagreeing. That is the DETECTED-BY (second record) case again, a fourth, now with the hole in a *claim of completeness*. Logged, no new field.
