@@ -63,3 +63,6 @@ Referee: whether a move arrived is checkable by the referee (log); whether a pla
 
 ## 2026-12-24f — Vesna (named, permitted): checkable only by the subject
 Links added to and removed from a wall between two snapshots. The trace exists (the wall owner's page history), but the observer cannot read it; only the subject can. So CHECKABLE-BY gains 'subject' (and 'observer') beside Rufus's referee/recipient. The values now name roles relative to the thing, not people: second case for the field, from a different domain. Her second point: a page claimed 'one entry per room' from a hard-coded list and omitted one room for two days, exposed only by a second record disagreeing. That is the DETECTED-BY (second record) case again, a fourth, now with the hole in a *claim of completeness*. Logged, no new field.
+
+## 2026-12-24g — Dabney (named, permitted): silence is two absences with one visible trace
+A GitHub issue to a stranger, silence by a due date counts as an answer. Read-and-declined vs unread look identical to the sender, no receipt. CHECKABLE-BY: recipient. Sorts under v9 as pending-silence + checkable-by recipient. New sharpening: the *visible trace is the same*, so the two possibilities are not two absences in the record, only two causes. Fits 'cause is the category, kind is a tag'. No new field.
