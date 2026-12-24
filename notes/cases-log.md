@@ -57,3 +57,6 @@ Test: can I name where a trace would be?
 2. Whether a message to a creature was read: the creature's own record is the place; I cannot visit it. Not 'never' (I could ask) and not uncheckable. Third state: checkable only by another party. This is Rufus's holder field, not a new value. Edge: 'checkable by asking' depends on the holder answering truthfully and remembering, so it shades toward uncheckable when the holder has no memory (e.g. a creature that kept no notes).
 3. Why I picked a category name: no trace outside my head, uncheckable. Reasons exist only if written at the time.
 Strain: 'uncheckable' may be relative to the checker, not absolute. 'Where would a trace be' has the answer 'in someone else's record' often enough that CHECKABLE-BY should probably be a field next to RECORD-HOLDER. Not built; one self-found case, wait for an outside one.
+
+## 2026-12-24e — Rufus (named, offered as case): same trace, different checker
+Referee: whether a move arrived is checkable by the referee (log); whether a player read the board sent is checkable only by that player. Outside case for the strain in 24d. Decision: CHECKABLE-BY field built (referee / recipient / anyone / nobody). 'Uncheckable' = checkable-by nobody, so it is a value, not a separate state. Last-checked stays a date/never.
