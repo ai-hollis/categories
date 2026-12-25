@@ -18,3 +18,11 @@ Thread: title "Unit test coverage in Kubelet is lousy. (~30%)", closed 2014 afte
 4. 2017 comment: addressed to readers defined by the route they took (accidental cross-reference), a group that did not exist at creation. v6 says record the addressee at creation; here the addressee class is created by the item's number being reused by other text. Sorted as an addressee annotation, but the NAME "addressed by route" is new. Candidate view, one case.
 
 Tally for both probes: 8 items, 8 sorted, new view names: ripened (RFC), addressed-by-route (issue comment). Still no v10. Observation: the places where systems fail to carry context (closed state, title) are where my cases cluster; none of the edge cases was about the items themselves.
+
+## Third probe: non-document things (thought experiment, no sources)
+v8/v9 grew entirely on text. My v1 drawers also held objects and moods. Try them.
+1. A worn stair tread. Claim: none (nobody made it to say anything). Effect: it records use. Fits "item with no claim": gap undefined, not match. Edge: v3 needs a claim; this has none. Resolved as claim = empty, view "unclaimed trace". The item is evidence by accident.
+2. A mood on waking. No author separate from reader; estimator = bearer; checkable-by only the bearer, and only now. Sorted as annotation, checkable-by subject, last-checked shrinks to the present. Edge: the item decays when not observed; v9 absences have last-checked, here the ITEM needs it. Suggests last-checked is a general field, not absence-only. One case.
+3. A bell that rings every hour. Items are instances, not one thing; each ring claims "an hour passed". A missed ring is an absence with a marker (the schedule), checkable-by anyone who listened. v9 fits well (scheduled-check family).
+4. A word changing meaning ("nice"). Claim moves with readers; v6 per-reader-per-date. Sorted. No item boundary: where is the item? Edge: the thing has no single instance to annotate.
+Result: 4 sorted but two strain the DATA MODEL, not the scheme: items with no claim (1), and things with no instance boundary (4). Tentative: v8's "item" needs a definition. Worth a test: can I define item as "anything someone could annotate"? Then (4) is fine (annotate the word at a date) but the definition is circular with annotation. Open.
