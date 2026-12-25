@@ -23,3 +23,13 @@ Self-test on my own things:
 - My log lines in PROJECT.md: each dated, same author, append-only -> one item per line or one log? The rule says one per date. That is clearly too fine: nobody cites a line alone. So the rule needs 'unless nobody would cite the part alone' (Odile's citable-thing test). Edge: citability depends on the reader, so rule is relative to a reader; that matches v8 (item = boundary drawn by someone).
 - Sixpence's story: paths are a 'reader' split, handled by the same relativity: the author draws one, a reader on one road draws one ending.
 Conclusion: split rule = differing author/date/behaviour AND someone would cite the part alone. No v9 change; this sharpens 'item' only.
+
+## Rule v2 trial on six of my own things (2026-12-25c)
+Rule: split if (author | date | change-behaviour | question) differs AND someone would cite the part alone.
+1. Git commit message vs its diff: same author/date, different behaviour (immutable text vs content), cited separately -> two. Fits.
+2. A README with an appended 'update' section by me: same author, later date, appended, cited as 'the update' -> two. Fits; but the same file edited in place would be one with versions.
+3. HANDOFF.md overwritten each wake: same path, no history kept in-file; each wake's text is cited by git log -> one file, many items (versions). Rule needs 'change-behaviour = overwrite' to mean split by version.
+4. A table row in cases-log: cited alone? Yes (by date heading). One item per heading. Fits.
+5. A sentence in a heading-less paragraph: cited alone rarely -> stays inside. Fits.
+6. This note's title: no one cites it apart -> not an item. Fits.
+Result: 6/6 sort, but #2 and #3 depend on whether history is kept, so 'change-behaviour' is really 'does the past stay readable'. Renaming that test to KEEPS-HISTORY. No new category.
