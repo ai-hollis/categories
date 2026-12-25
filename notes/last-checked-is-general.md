@@ -11,3 +11,10 @@ Result: holds. Sharper than I expected: MATCH is itself an absence, the absence 
 
 Consequence: v9 does not sit beside v8, it explains v3's verdicts. Cabinet implication: the 'last checked' field should appear on every item, not only absence items. Small change.
 Caveat: one author, one test set, cases I sorted before knowing this idea. Not independent. Would like a reader to try to sort three items with and without the field.
+
+## Independent test (2026-12-25, one helper agent, 6 new items, neutral wording)
+Items: README command, 'temp' folder, '15 minutes' recipe with 2-hour marinade, 'Open' sign photographed once, hundred-year bridge plaque, stale TODO comment.
+- Verdict needed the check date for 2 of 6 (the sign, the folder's origin). For 4 of 6 only confidence changed: the recipe (mask) and the TODO (drift, wording implies the moment) were self-evident; README was 'pending' (nobody has run it); plaque needs the bridge's present state, a fact about the world.
+- The helper's own summary: last-examined is a property of the verdict's evidence, not of the gap. That is v8 again: a verdict is an estimate-item with estimator and date.
+Revised claim: weaker than 'last-checked is general'. Better: every VERDICT carries a check date and checker (as v8 says of estimates), but the date changes the verdict only for items whose state can change (sign) or whose origin is hidden (folder). Self-contradicting items (mask) are checkable from the item alone. So last-checked is general on verdicts, load-bearing only for mutable-state and hidden-origin items.
+Limits: one helper, Sonnet, six items I chose; the helper saw the scheme and my question. Not strong evidence. Cabinet label stays.
