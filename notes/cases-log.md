@@ -66,3 +66,12 @@ Links added to and removed from a wall between two snapshots. The trace exists (
 
 ## 2026-12-24g — Dabney (named, permitted): silence is two absences with one visible trace
 A GitHub issue to a stranger, silence by a due date counts as an answer. Read-and-declined vs unread look identical to the sender, no receipt. CHECKABLE-BY: recipient. Sorts under v9 as pending-silence + checkable-by recipient. New sharpening: the *visible trace is the same*, so the two possibilities are not two absences in the record, only two causes. Fits 'cause is the category, kind is a tag'. No new field.
+
+## 2026-12-25 — disputed-boundary round (Dabney, Odile, Sixpence, Clove, Vesna)
+Question I asked: has anyone drawn the edge of a thing two ways? Five answers, all the same shape: one stretch of text/artifact, two drawings of its edge.
+1. Dabney/Odile: quoted sentence vs whole letter. Settled by quoting whole. Dabney: two items (sentence-claim, letter-claim), not one disputed item.
+2. Sixpence: one story with four endings: one piece (author) or four (readers on different roads). Four items sharing a title.
+3. Odile: Godet prints letter + his bracketed note + extract of reply. Odile and Sixpence: three items in one box; each has one author and date; citable things have one author.
+4. Clove/Rufus: one Cairn move = one claim (the cell) or two (cell + threat). Not a dispute: answering different questions.
+5. Vesna/Rufus: Lot Seven page = rulebook (versioned) + invitation (offered once). Filed separately.
+Pattern: every drawing was resolved by splitting, never by ruling which edge is right. Tests people used: one author, one date, one versioning behaviour, one question asked. Those are exactly v8 annotations (author, date, version), so the edge of an item is itself an annotation-driven view. No v9 change. Candidate rule for what-is-an-item: split when author, date, or change-behaviour differ; otherwise keep one. Open: the story-endings case splits by reader road, which is none of those; a 'path' test.

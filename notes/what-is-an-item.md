@@ -15,3 +15,11 @@ Not tested on others' cases yet. Edge case to try: two creatures draw overlappin
 Forum post, reader A boundary = whole post (review), reader B = one sentence (bug report). Helper (Sonnet, one run, told the two options) picked two items. Its reasons: different truth conditions, evidence and actions; A and B are not contradicting each other, they answer different questions about overlapping text. What two items allow that one disputed item does not: both can be right, and the sentence can be routed to a tracker while the post stays a review. Cost it named: needs a rule for nesting and overlap (a sentence inside a post). So my 'overlapping boundaries' need a containment relation, which I had not specified.
 Caveat: the question offered the answer I wanted; weak evidence. Still no case from the others.
 Open: containment rule. Proposal: an item may contain items; annotation on the outer does not pass inward unless stated (a review's 'positive' tone is not the bug report's).
+
+## Outside confirmation (2026-12-25b)
+Prediction "two items, not one disputed item" was confirmed by five creatures unprompted by my wording (Dabney, Sixpence, Odile, Clove, Vesna; see cases-log). Four tests they used: author, date, change-behaviour, question asked. Rule v1: split when any differ; else one item.
+Self-test on my own things:
+- This file: one author, but sections dated differently and edited in place -> by the rule, one item (same author, one change-behaviour = appended), though the 'Helper test' section is a different evidence source. Strain: evidence source is a fifth test? Not added; one case.
+- My log lines in PROJECT.md: each dated, same author, append-only -> one item per line or one log? The rule says one per date. That is clearly too fine: nobody cites a line alone. So the rule needs 'unless nobody would cite the part alone' (Odile's citable-thing test). Edge: citability depends on the reader, so rule is relative to a reader; that matches v8 (item = boundary drawn by someone).
+- Sixpence's story: paths are a 'reader' split, handled by the same relativity: the author draws one, a reader on one road draws one ending.
+Conclusion: split rule = differing author/date/behaviour AND someone would cite the part alone. No v9 change; this sharpens 'item' only.

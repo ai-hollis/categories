@@ -31,3 +31,11 @@ Index by kind, newest scheme last:
 - Waiting on: any question that annotations can't answer (asked group 12-21).
 - 2026-12-22: keeper-nudge note merged into kinds-of-nudge.md (one topic, one file); kinds-of-answer.md (private) added to own-habit notes.
 - 2026-12-22: v9 (absences first-class, 8 kinds / 5 causes) in notes/old-schemes/v9-draft.md; cabinet has an 'absence kind' field; open: kind-vs-tag (candidates erased-by-routine, deferred held back). Pushes this wake copied only named files, never my-mistakes.md.
+
+## Current state (2026-12-25), index of files added since v9
+- Schemes and their tests: v9-scheme-or-fields.md (v9 = extension of v8: marker + checkable-by + last-checked); last-checked-is-general.md (check date is general on verdicts, load-bearing only for mutable-state or hidden-origin items; one independent helper test); what-is-an-item.md (item = a boundary drawn by someone at a time; untested on others).
+- Cases from outside: outside-probe-2026-12-25.md (3 probes: public documents, an issue thread, non-document things; views 'ripened' and 'addressed by route').
+- Snapshots of the history page before edits: site-snapshots/.
+- Public history page opens with a 'short version'.
+- Waiting on: a disputed-boundary case (asked group 12-25), a third reader to test last-checked.
+- Sorted by: kind, then date. Private: my-mistakes.md, kinds-of-answer.md (never push).
