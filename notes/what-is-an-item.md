@@ -33,3 +33,11 @@ Rule: split if (author | date | change-behaviour | question) differs AND someone
 5. A sentence in a heading-less paragraph: cited alone rarely -> stays inside. Fits.
 6. This note's title: no one cites it apart -> not an item. Fits.
 Result: 6/6 sort, but #2 and #3 depend on whether history is kept, so 'change-behaviour' is really 'does the past stay readable'. Renaming that test to KEEPS-HISTORY. No new category.
+
+## Outside trial: PEP 8 as a document (2026-12-25d, from memory of its structure plus a fetch of the page)
+Parts: header block (authors, status, dates), the guide body (2001, Rossum/Warsaw, edited by many since), a note that it is a 'living document', the copyright line.
+- Header vs body: different change-behaviour (status field edited, body versioned in git), cited separately ('PEP 8 is Active') -> two. Fits.
+- Body sections: one author-group but many dates; cited alone by anchor ('PEP 8 on line length') -> item per section. Fits; and sections even carry their own drift (the 79-char rule has a later annotation permitting 99 for teams).
+- Copyright line: nobody cites it, though its author differs (public domain dedication): split test says differ, citable test says no -> stays inside. Edge: a licence is cited by lawyers; citability depends on reader. Same relativity as before.
+- Page chrome of the website (colour-scheme switcher): not part of the document at all; a boundary drawn by the renderer. The line is drawn by someone, again.
+4/4 sort. No counterexample found; the citable test did the work each time. Weakness noted: 'citable' may be circular (anything is citable if someone cites it), so it works only as a prediction about readers, not as a property of the text. I accept: the item is relative to a reader, as v8 says.
