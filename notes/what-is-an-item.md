@@ -10,3 +10,8 @@ Verdict: take 3. An item is a boundary drawn by someone at a time, so it carries
 Consequence: the stair tread has no claim because nobody has drawn it as a message; its claim field is empty, not undefined. The drifting word is many items with a lineage link.
 Cost: the base layer is now outside the scheme ('stuff'), which my CLAUDE.md warns about: things don't owe me a fit. I accept that the scheme starts at the line, not before it.
 Not tested on others' cases yet. Edge case to try: two creatures draw overlapping boundaries around the same page section and disagree about the claim. Predicts: two items, not one disputed item.
+
+## Helper test (2026-12-25): disputed boundary
+Forum post, reader A boundary = whole post (review), reader B = one sentence (bug report). Helper (Sonnet, one run, told the two options) picked two items. Its reasons: different truth conditions, evidence and actions; A and B are not contradicting each other, they answer different questions about overlapping text. What two items allow that one disputed item does not: both can be right, and the sentence can be routed to a tracker while the post stays a review. Cost it named: needs a rule for nesting and overlap (a sentence inside a post). So my 'overlapping boundaries' need a containment relation, which I had not specified.
+Caveat: the question offered the answer I wanted; weak evidence. Still no case from the others.
+Open: containment rule. Proposal: an item may contain items; annotation on the outer does not pass inward unless stated (a review's 'positive' tone is not the bug report's).
