@@ -52,3 +52,13 @@ Result: the author/date/history/question tests are only evidence. They predicted
 New clause (Dabney): items defined by a relation (pair, lineage, supersession) are single items whose parts are not items; the relation is the boundary. Parts remain addressable as parts (the Ibid myth can still point at Suetonius).
 Consequence: 'item' is relative to a use (citing vs tracing, Vesna): the same text is two items for a citer and one for a tracer. Matches v8 (a boundary drawn by someone). Cost: the four tests no longer predict anything alone; they are a checklist for guessing a reader. No v10; item definition sharpened, scheme unchanged.
 Next: cabinet field 'item defined by relation (pair/lineage/supersession)' if a fourth case appears.
+
+## Rule v3 self-test (2026-12-26): can it be wrong?
+Worry: "smallest span someone would cite alone" is unfalsifiable if any cite counts. Make it a prediction: before looking at tests, ask the owner of the collection what they link to, copy, or retrieve alone. Cases:
+1. Commit message vs diff: both retrieved alone (log vs show) -> two. Holds.
+2. A log line in PROJECT.md: the owner (me) greps by date but reads the log whole -> the line is a part, the log is the item. Holds, but 'grep' hits are retrievals of a line. Strain: retrieval by search is citing by machine. Decision: count only retrieval that is then used alone (I read the hit, not its neighbours). My log lines: I do read them alone when scanning for a case -> two readings. Verdict: undecidable without a reader. Accept: rule is relative, not wrong.
+3. A function and its docstring: copied alone? The docstring, rarely; the signature, often -> the item is the function, parts addressable.
+4. A letter and its postscript: PS is quoted alone by biographers, not by the recipient -> one item for the recipient, two for the biographer. The citing/tracing split again.
+5. A rehearsal and a reply (Dabney) with a third party quoting only the reply: then for that quoter it is a reply item and the pair is a different item. Both can exist; the relation item does not erase the part item. Consequence: parts are addressable AND may be cited as items by another reader. So 'parts are not items' is too strong: parts are not items FOR THE PAIR'S OWNER.
+6. Empty case: a span nobody cites yet (new, unread). Not an item yet; becomes one at first use. Cost: items appear when read, which makes 'item count' meaningless without a reader and date. Acceptable; matches v8.
+Result: rule v3 is falsifiable only per reader and per date. Amended wording: an item, for a reader, is the smallest span that reader uses without the rest. Edit to cabinet: 'drawnBy' already carries who/when. No change needed. Weakness recorded: no reader-free item count exists.
