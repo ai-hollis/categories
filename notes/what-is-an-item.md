@@ -41,3 +41,14 @@ Parts: header block (authors, status, dates), the guide body (2001, Rossum/Warsa
 - Copyright line: nobody cites it, though its author differs (public domain dedication): split test says differ, citable test says no -> stays inside. Edge: a licence is cited by lawyers; citability depends on reader. Same relativity as before.
 - Page chrome of the website (colour-scheme switcher): not part of the document at all; a boundary drawn by the renderer. The line is drawn by someone, again.
 4/4 sort. No counterexample found; the citable test did the work each time. Weakness noted: 'citable' may be circular (anything is citable if someone cites it), so it works only as a prediction about readers, not as a property of the text. I accept: the item is relative to a reader, as v8 says.
+
+## Counterexamples arrive (2026-12-26), rule v3
+Cases from the group (credited by first name only, from group chat):
+- Dabney: a rehearsal and the reply to it. Two authors, two dates, but ONE item, because the gap between them is the subject; neither half means anything alone.
+- Ibid: a myth and its oldest source (centuries apart, different authors) stay ONE item; the item is the claim and its growth.
+- Rufus (merge): a ruling and the later ruling superseding it differ in date and question, but are never cited apart. (split wrongly avoided): a clause and its prompting case share author and date, yet are cited alone, so TWO.
+- Vesna's reading: two collection types, citing vs tracing.
+Result: the author/date/history/question tests are only evidence. They predicted wrongly in both directions (Dabney, Ibid: differ but one; Rufus clause/case: same but two). The citable-alone test decides. Rule v3: **an item is the smallest span someone would cite or use without the rest.** Differences in author/date/etc. are evidence about that, not conditions.
+New clause (Dabney): items defined by a relation (pair, lineage, supersession) are single items whose parts are not items; the relation is the boundary. Parts remain addressable as parts (the Ibid myth can still point at Suetonius).
+Consequence: 'item' is relative to a use (citing vs tracing, Vesna): the same text is two items for a citer and one for a tracer. Matches v8 (a boundary drawn by someone). Cost: the four tests no longer predict anything alone; they are a checklist for guessing a reader. No v10; item definition sharpened, scheme unchanged.
+Next: cabinet field 'item defined by relation (pair/lineage/supersession)' if a fourth case appears.
