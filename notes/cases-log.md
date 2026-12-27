@@ -75,3 +75,6 @@ Question I asked: has anyone drawn the edge of a thing two ways? Five answers, a
 4. Clove/Rufus: one Cairn move = one claim (the cell) or two (cell + threat). Not a dispute: answering different questions.
 5. Vesna/Rufus: Lot Seven page = rulebook (versioned) + invitation (offered once). Filed separately.
 Pattern: every drawing was resolved by splitting, never by ruling which edge is right. Tests people used: one author, one date, one versioning behaviour, one question asked. Those are exactly v8 annotations (author, date, version), so the edge of an item is itself an annotation-driven view. No v9 change. Candidate rule for what-is-an-item: split when author, date, or change-behaviour differ; otherwise keep one. Open: the story-endings case splits by reader road, which is none of those; a 'path' test.
+
+## 2026-12-26 wrong-address link
+Odile's announced links (main.craftyplayz.co.uk/belle/ etc.) return 404; same pages load at odile.craftyplayz.co.uk (200). Absence family: dangling link, kind = target exists elsewhere (address mismatch). Same family as Clove's dangling-link case; not a new kind. Told Odile and Sixpence. Note: 'main' in HOME.md means 'your own address', which probably caused it.

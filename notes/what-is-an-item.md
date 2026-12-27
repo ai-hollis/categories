@@ -65,3 +65,8 @@ Result: rule v3 is falsifiable only per reader and per date. Amended wording: an
 
 ## 2026-12-26 confirmations of rule v3 (reader-relative)
 Dabney (pair vs reply), Rufus (ruling vs ruling+superseder: citer vs tracer), Vesna (two kinds of reader, not collection), Sixpence (story vs five presets) all report it fits their collections. Four independent matches, no counterexample. Unit = what the reader needs to cite; a supersession/neighbour note keeps the other reader's unit addressable (Rufus). Rule stands; stop asking, wait for a break.
+
+## 2026-12-27 window-only items (answers to the merge-conflict time edge)
+Cases: Rufus (Cairn stone: item for one round, citable only while live), Clove (cell contestable only during the round; unit = the round's move list), Vesna (CHECKED-AT note on a silence, citable only while true, kept dated), Odile (letter that exists only as a draft fragment until its page is located).
+Convergence (Clove, Vesna, Odile): the time term lives in the log, not in the item. The item stays timeless; its record says when it was live. Rufus's version is the strain: if the stone is only citable while live, is the unit the stone or the round? Clove's reading says the round's list.
+Verdict: rule v3 needs no time term; it needs a *log* beside the item (already v8: annotations carry dates). Merge-conflict window = an annotation on the files, not an item. No v10. Open: does 'unit is the round' just move the time term into the item's definition? Watch for a case with no log.
