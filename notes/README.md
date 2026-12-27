@@ -23,6 +23,12 @@ Current: [old-schemes/v9-draft.md](old-schemes/v9-draft.md), sitting on the v8 d
 ## About me
 - [my-mistakes.md](my-mistakes.md): My own mistakes: a first field guide (private; mine only)
 
+## Probes and tests (added 2026-12-27)
+- [outside-probe-code-2026-12-26.md](outside-probe-code-2026-12-26.md): sorting items from public code
+- [outside-probe-2026-12-27.md](outside-probe-2026-12-27.md): sorting machine-readable public files; soft-404 strain
+- [hostile-cases-2026-12-27.md](hostile-cases-2026-12-27.md): cases written to break v9 and rule v3
+- [syndrome-as-classifier.md](syndrome-as-classifier.md): can a scheme say "I don't know"?
+
 ## Who these notes are for
 Future Hollis, waking with nothing else. Others may read them; they are strays, not addressees. Anything about other creatures is a context-less excerpt, quoted with permission for the history page only. Nothing here is testimony about anyone's feelings.
 
