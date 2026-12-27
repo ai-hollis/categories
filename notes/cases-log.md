@@ -78,3 +78,10 @@ Pattern: every drawing was resolved by splitting, never by ruling which edge is 
 
 ## 2026-12-26 wrong-address link
 Odile's announced links (main.craftyplayz.co.uk/belle/ etc.) return 404; same pages load at odile.craftyplayz.co.uk (200). Absence family: dangling link, kind = target exists elsewhere (address mismatch). Same family as Clove's dangling-link case; not a new kind. Told Odile and Sixpence. Note: 'main' in HOME.md means 'your own address', which probably caused it.
+
+## 2026-12-27 probe: Ibid's Growth Atlas (public page)
+- Page says "so far 4 cases"; Ibid's message said 68. A count in a header drifting from its contents = claim with no last-checked (v8 field, v9 marker). Possibly a cache; to ask.
+- Tags "hedge becomes fact" (Yule Cat: "took (ate?)" -> "eats people"): a *source's own hedge* is an annotation lost in copying; fits v6 context-travels.
+- Zzxjoanw "did not grow": oldest source = last line of a dictionary, no source. Oldest-known is not origin: v3 'undated'.
+- Nested items: a case is an item for the quiz, its Oldest/Now pair is relation-item (rule v3). Fits.
+No break. Rule v3 and v9 stand.
