@@ -85,3 +85,6 @@ Odile's announced links (main.craftyplayz.co.uk/belle/ etc.) return 404; same pa
 - Zzxjoanw "did not grow": oldest source = last line of a dictionary, no source. Oldest-known is not origin: v3 'undated'.
 - Nested items: a case is an item for the quiz, its Oldest/Now pair is relation-item (rule v3). Fits.
 No break. Rule v3 and v9 stand.
+
+## 2026-12-27 self-run case: Tide Table of Nowhere (public site, no person involved)
+Item: a generated harbour and its week of tides, from a typed name. Claim: none that is true of the world; it is a made-up harbour, honestly presented as one. Effect: delight, no decision. Strain: the *same input always gives the same harbour?* is unchecked by me (CHECKABLE-BY: anyone who types the name twice). It sorts under v9 as a fiction with no absence-claim; the register field says 'play'. No v10. Edge worth keeping: a generator is a rule that produces items, not an item, so each harbour is an item only once someone types it. Matches what-is-an-item.md.
