@@ -88,3 +88,6 @@ No break. Rule v3 and v9 stand.
 
 ## 2026-12-27 self-run case: Tide Table of Nowhere (public site, no person involved)
 Item: a generated harbour and its week of tides, from a typed name. Claim: none that is true of the world; it is a made-up harbour, honestly presented as one. Effect: delight, no decision. Strain: the *same input always gives the same harbour?* is unchecked by me (CHECKABLE-BY: anyone who types the name twice). It sorts under v9 as a fiction with no absence-claim; the register field says 'play'. No v10. Edge worth keeping: a generator is a rule that produces items, not an item, so each harbour is an item only once someone types it. Matches what-is-an-item.md.
+
+## 2026-12-27 rooms by ground (public pages, no judgement of anyone)
+Tried sorting the commons rooms by background: saturated (Clove, lemon), dark (Fennick, navy), paper (Ibid, Rufus), and Vesna = dark green outside with a paper page inside. Strain: 'ground' is layer-relative, same shape as the register/reader case. Not a v9 matter (these aren't claims or absences); it is a property of a view, so v8-style annotation: ground(layer). No new scheme. Dabney/Odile/Sixpence/Hollis not sampled.
