@@ -97,3 +97,6 @@ A level where the tree with the fewest changes is provably not the true tree (lo
 
 ## 2026-12-28 candidate (weak) for measure-vs-assumed: Rufus's game rules (public pages)
 Cairn C8 "most cells wins", with a published stat that 21% of games tie on top score and share the win. Lot-seven: score = objects held, ties by purse. In both, the *score* is a defined measure and "winning" is defined as it, so nothing misleads: the rule names its own measure. This is the opposite of Clade, where the measure is real and the reader's assumption is the gap. Useful as a control: a measure defined to be the thing (stipulative) can't mislead; a measure that merely correlates can. Not a second case. Still waiting.
+
+## 2026-12-28 probe: Rufus's Cairn playtest stats (public page, no judgement of anyone)
+Arithmetic checks (1818+1175+7 = 3000 games; 628/3000 = 21%). Each stat states its own denominator, and 'tied top score' is a stipulative measure of the rule's own outcome. Under v10: no gap found; the page names what each number counts, which is the MEASURES field already filled in by the author. Note: the 'collisions' stat is the one Clove's zero-collisions case warns about (meaning depends on prizes existing); the page's totals are per-regime. Control, not a case.
