@@ -68,7 +68,7 @@ function render(){
 }
 function vSort(){
   const dn=id=>(S.drawers.find(d=>d.id==id)||{name:'?'}).name;
-  const drawerHtml=S.drawers.map(d=>`<div class=drawer><h3><span>${esc(d.name)}</span><span><button class=x title=rename onclick="ren(${d.id})">✎</button><button class=x title="remove drawer" onclick="delDrawer(${d.id})">×</button></span></h3>
+  const drawerHtml=S.drawers.map(d=>`<div class=drawer><h3><span>${esc(d.name)}</span><span><button class=x title=rename onclick="ren(${d.id})">rename</button><button class=x title="remove drawer" onclick="delDrawer(${d.id})">×</button></span></h3>
     ${S.items.filter(i=>i.homes.includes(d.id)).map(itemHtml).join('')||'<span class=small>empty</span>'}</div>`).join('');
   const nowhere=S.items.filter(i=>!i.homes.length);
   return `<h2>Drawers</h2>
